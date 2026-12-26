@@ -9,7 +9,7 @@ Sitio estático sin frameworks ni dependencias de build: HTML5, CSS y JavaScript
 - `index.html` — portada (header fijo, hero, presentación, atención dental, equipo, galería con lightbox, contacto/citas, mapa y footer)
 - `aviso-legal.html`, `privacidad.html` — documentos legales base
 - `assets/styles.css`, `assets/main.js`, `assets/favicon.svg`
-- `assets/img/` — 6 fotografías reales optimizadas de la clínica (`clinica-01.jpg` a `clinica-06.jpg`), procedentes de las imágenes facilitadas para este proyecto
+- `assets/img/` — 5 fotografías reales optimizadas de la clínica (`clinica-01.jpg`, `clinica-03.jpg`, `clinica-04.jpg`, `clinica-05.jpg`, `clinica-06.jpg`) y `stock-profesional.jpg` (imagen de stock dental usada en la sección de equipo a la espera de una fotografía real autorizada del profesional)
 
 ## Datos verificados
 
@@ -21,6 +21,7 @@ Sitio estático sin frameworks ni dependencias de build: HTML5, CSS y JavaScript
 ## Notas
 
 - No se han inventado tratamientos, precios, credenciales ni reseñas. La sección «Atención dental» describe principios generales de atención y remite a la clínica para información específica.
+- Se descartó una de las imágenes facilitadas por contener rótulos de un negocio ajeno a la clínica; la sección «Equipo» emplea una fotografía de stock dental claramente identificada como tal, sustituible por un retrato real autorizado.
 - El formulario no simula un backend ni ofrece reservas online: prepara un mensaje y lo abre en WhatsApp al número oficial.
 - Los textos legales son bases informativas y requieren revisión/validación del titular o asesoría jurídica antes de su publicación definitiva.
 
